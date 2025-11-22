@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #e9eaed;
+  color: #010610;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4px 26px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 23px;
+}
+
+header h1 {
+  font-size: 2.4rem;
+  font-weight: 80;
+  letter-spacing: 0px;
+  color: #af3264;
+}
+
+.tagline {
+  margin-top: 25px;
+  font-size: 1rem;
+  color: #190101;
+}
+
+.section {
+  background: #ffffff;
+  width: 100%;
+  max-width: 720px;
+  margin-bottom: 25px;
+  padding: 20px 22px;
+  border-radius: 14px;
+  border: 1px solid #af3264;
+  box-shadow: 0 1px 20px rgb(174, 48, 64);
+}
+
+.section h2 {
+  font-size: 1.0rem;
+  margin-bottom: 10px;
+  color: #000000;
+}
+
+.section p {
+  line-height: 1.6;
+  font-size: 0.9rem;
+  color: #000000;
+}
+
+.skills-list,
+.education-list {
+  list-style: none;
+  margin-top: 8px;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skills-list li {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid #b7bbc1;
+  background: #647892;
+  font-size: 0.9rem;
+  color: #1d4ed8;
+}
+
+.education-list li {
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+  color: #576274;
+}
+
+a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 3rem;
+  }
+
+  .section {
+    padding: 16px 12px;
+  }
+}
